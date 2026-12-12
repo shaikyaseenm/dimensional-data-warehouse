@@ -1,0 +1,4 @@
+policyholder_id,full_name,state_code,risk_tier,credit_band
+PH-101,Elena Carter,TX,High,620-659
+PH-102,Marcus Vance,IL,Standard,660-719
+PH-103,Priya Nair,TX,Preferred,720+

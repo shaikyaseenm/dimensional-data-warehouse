@@ -1,0 +1,4 @@
+policy_id,product_line,coverage_limit_usd,annual_premium_usd,underwriting_status
+POL-501,Commercial Auto,500000,4200,Active
+POL-502,Property Liability,1000000,6800,Active
+POL-503,Workers Comp,750000,5100,Active

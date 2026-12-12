@@ -1,0 +1,4 @@
+claim_id,claim_date,policyholder_id,policy_id,adjuster_id,claim_type,claim_status,claimed_amount_usd,approved_amount_usd
+CLM-9006,2026-02-05,PH-103,POL-503,ADJ-02,Ergonomic Claim,Settled,6400,5900
+CLM-9007,2026-02-09,PH-104,POL-504,ADJ-03,Ransomware Incident,Under Review,48000,35000
+CLM-9008,2026-02-14,PH-102,POL-502,ADJ-02,Fire Damage,Settled,31000,27500

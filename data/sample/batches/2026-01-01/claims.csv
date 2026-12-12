@@ -1,0 +1,4 @@
+claim_id,claim_date,policyholder_id,policy_id,adjuster_id,claim_type,claim_status,claimed_amount_usd,approved_amount_usd
+CLM-9001,2026-01-04,PH-101,POL-501,ADJ-01,Collision,Settled,14500,12000
+CLM-9002,2026-01-08,PH-102,POL-502,ADJ-02,Water Damage,Settled,22000,19500
+CLM-9003,2026-01-12,PH-103,POL-503,ADJ-01,Workplace Injury,Settled,9800,8400
